@@ -44,7 +44,7 @@
   "dateModified": "2026-11-19"
 }</script>
 </head>
-<body class="bg-slate-950 text-slate-100">
+<body class="bg-slate-900 text-slate-100">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <a href="index.html" class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold mb-8 inline-block">← Kembali ke Artikel</a>
 
@@ -55,7 +55,7 @@
                 <p class="text-slate-400">Dipublikasikan 16 November 2026 | Waktu baca: 9 menit</p>
             </div>
 
-            <img src="thumb-7.png" alt="Thumbnail artikel DEBATRE" class="w-full rounded-xl border border-slate-800 mb-8" width="1200" height="630" loading="eager">
+            <img src="thumb-7.png" alt="Thumbnail artikel DEBATRE" class="w-full rounded-xl border border-slate-700 mb-8" width="1200" height="630" loading="eager">
 
 
             <div class="prose prose-invert text-slate-300 space-y-6">
@@ -67,7 +67,7 @@
 
                 <p>Ini kesalahan paling dasar, tapi akibatnya besar. Angka di label barang adalah <strong>daya</strong> (Watt), bukan <strong>energi</strong> (Watt-jam). Yang perlu dihitung untuk kebutuhan harian adalah energi — daya dikali lama pemakaian.</p>
 
-                <div class="bg-slate-900/60 border border-slate-800 rounded-lg p-5 my-6">
+                <div class="bg-slate-800/60 border border-slate-700 rounded-lg p-5 my-6">
                     <p class="text-sm text-slate-300 mb-2"><strong>Contoh nyata:</strong></p>
                     <p class="text-sm text-slate-300">Kulkas tertulis 100 W. Kalau dihitung “100 W”, orang menyimpulkan butuh panel kecil. Padahal kulkas menyala 24 jam:</p>
                     <p class="text-cyan-300 font-bold mt-2">100 W × 24 jam = 2.400 Wh/hari</p>
@@ -80,7 +80,7 @@
 
                 <p>Energi yang keluar dari baterai tidak seluruhnya sampai ke alat listrik. Ada inverter yang bekerja di kisaran efisiensi 85–95%, ada rugi kabel, rugi panas, dan rugi standby. Kalau semua itu diabaikan, baterai akan selalu terasa “kurang”.</p>
 
-                <div class="bg-slate-900/60 border border-slate-800 rounded-lg p-5 my-6">
+                <div class="bg-slate-800/60 border border-slate-700 rounded-lg p-5 my-6">
                     <p class="text-sm text-slate-300 mb-2"><strong>Cara membetulkan:</strong> bagi kebutuhan beban dengan efisiensi sistem.</p>
                     <p class="text-cyan-300 font-bold">Wh baterai = Wh beban ÷ η</p>
                     <p class="text-sm text-slate-400 mt-2">Dengan η = 0,85: beban 3.370 Wh menjadi <strong>3.965 Wh</strong> yang harus disediakan baterai. Selisih 595 Wh itu bukan angka kecil — itu setara satu panel 150 Wp bekerja 4 jam.</p>
@@ -92,7 +92,7 @@
 
                 <p>Untuk pemakaian sepanjang tahun, perhitungan harus memakai kondisi terburuk yang masih wajar — bukan kondisi terbaik:</p>
 
-                <img src="il-psh.png" alt="Grafik kebutuhan panel pada PSH 5, 4, dan 3 untuk beban yang sama" class="w-full rounded-xl border border-slate-800 my-6" width="1000" height="560" loading="lazy">
+                <img src="il-psh.png" alt="Grafik kebutuhan panel pada PSH 5, 4, dan 3 untuk beban yang sama" class="w-full rounded-xl border border-slate-700 my-6" width="1000" height="560" loading="lazy">
 
                 <ul class="space-y-2 text-slate-300">
                     <li>• <strong>Cerah (kemarau):</strong> ±5 jam puncak</li>
@@ -106,7 +106,7 @@
 
                 <p>Panel yang dijual di pasaran diukur di laboratorium, kondisi bersih, suhu ideal, tanpa bayangan. Di atap rumah ada debu, daun, bayangan tiang, panas yang menurunkan tegangan, dan penuaan panel. Faktor cadangan 1,25 dipakai untuk menutup semua itu.</p>
 
-                <div class="bg-slate-900/60 border border-slate-800 rounded-lg p-5 my-6">
+                <div class="bg-slate-800/60 border border-slate-700 rounded-lg p-5 my-6">
                     <p class="text-cyan-300 font-bold">Wp panel = (Wh × 1,25) ÷ PSH</p>
                     <p class="text-sm text-slate-400 mt-2">Tanpa faktor 1,25, panel akan pas-pasan saat cuaca bagus dan <strong>kurang</strong> saat cuaca buruk — tepat ketika listrik paling dibutuhkan.</p>
                 </div>
@@ -115,7 +115,7 @@
 
                 <p>Ini yang paling mahal akibatnya. Baterai tidak boleh dikosongkan 100%. Untuk lithium (LiFePO4) aman di kisaran 80% (DoD 0,8); untuk timbal/aki (SLA) sebaiknya 50% (DoD 0,5). Kalau DoD diabaikan, kapasitas baterai yang dibeli bisa hanya separuh dari yang dibutuhkan.</p>
 
-                <div class="bg-slate-900/60 border border-slate-800 rounded-lg p-5 my-6">
+                <div class="bg-slate-800/60 border border-slate-700 rounded-lg p-5 my-6">
                     <p class="text-cyan-300 font-bold">Ah baterai = Wh ÷ (Tegangan × DoD)</p>
                     <p class="text-sm text-slate-400 mt-2">Beban 3.965 Wh di sistem 24 V: lithium → 3.965 ÷ (24 × 0,8) = <strong>206 Ah</strong>. Kalau memakai aki SLA → 3.965 ÷ (24 × 0,5) = <strong>330 Ah</strong>. Beda 124 Ah, dan itu beda biaya yang sangat nyata.</p>
                 </div>
@@ -125,13 +125,13 @@
                 <p>Rumah kecil dengan beban berikut:</p>
 
                 <div class="overflow-x-auto my-6">
-                    <table class="w-full text-sm border border-slate-800">
+                    <table class="w-full text-sm border border-slate-700">
                         <thead class="bg-slate-900/70 text-slate-300">
                             <tr>
-                                <th class="text-left px-3 py-2 border-b border-slate-800">Beban</th>
-                                <th class="text-right px-3 py-2 border-b border-slate-800">Daya</th>
-                                <th class="text-right px-3 py-2 border-b border-slate-800">Jam/hari</th>
-                                <th class="text-right px-3 py-2 border-b border-slate-800">Wh/hari</th>
+                                <th class="text-left px-3 py-2 border-b border-slate-700">Beban</th>
+                                <th class="text-right px-3 py-2 border-b border-slate-700">Daya</th>
+                                <th class="text-right px-3 py-2 border-b border-slate-700">Jam/hari</th>
+                                <th class="text-right px-3 py-2 border-b border-slate-700">Wh/hari</th>
                             </tr>
                         </thead>
                         <tbody class="text-slate-300">
@@ -181,7 +181,7 @@
 
                 <p>Untuk menghindari hitung manual yang rawan salah, gunakan <a href="/" class="text-cyan-400 hover:text-cyan-300 underline">kalkulator DEBATRE</a>. Masukkan daya output, jam pemakaian, tegangan sistem, kondisi cuaca, dan efisiensi inverter — hasilnya langsung berupa kebutuhan panel (Wp), baterai (Ah), arus beban, dan arus pengisian. Semua rumus di artikel ini sudah dipakai di sana.</p>
 
-                <div class="bg-slate-900/50 border border-slate-800 rounded-lg p-6 my-8">
+                <div class="bg-slate-900/50 border border-slate-700 rounded-lg p-6 my-8">
                     <p class="text-sm text-slate-400"><strong>Kesimpulan:</strong> kesalahan yang paling mahal bukan pada rumus, tapi pada angka yang dimasukkan. Memakai Watt sebagai ganti Watt-jam, mengabaikan efisiensi, memilih PSH 5 untuk pemakaian sepanjang tahun, melupakan cadangan 25%, dan menghitung baterai tanpa DoD — lima hal ini yang membuat biaya membengkak atau sistem kekurangan. Betulkan kelimanya, dan pembelian pertama biasanya sudah cukup.</p>
                 </div>
 
@@ -201,7 +201,7 @@
             </div>
         
         <!-- SEO-BACA-JUGA -->
-        <nav class="mt-10 p-5 rounded-2xl border border-slate-800 bg-slate-900/60">
+        <nav class="mt-10 p-5 rounded-2xl border border-slate-700 bg-slate-800/60">
             <p class="font-semibold text-white mb-3">Baca juga &amp; hitung kebutuhan Anda</p>
             <ul class="list-disc pl-5 space-y-2 text-slate-300">
                 <li><a class="text-cyan-400 underline" href="/artikel/artikel-1.html">Penggunaan PLTS di Indonesia</a></li>
@@ -212,7 +212,7 @@
         </nav>
         </article>
 
-        <footer class="border-t border-slate-800 mt-12 pt-8 text-center text-slate-500 text-sm">
+        <footer class="border-t border-slate-700 mt-12 pt-8 text-center text-slate-500 text-sm">
             <p>&copy; 2026 DEBATRE. Informasi energi terbarukan untuk Indonesia.</p>
         </footer>
     </div>
